@@ -1,2 +1,0 @@
-# house-model
-Private page
